@@ -434,4 +434,5 @@ The Job Acceptance Prediction System is designed to help HR professionals, recru
 The Job Acceptance Prediction System is an end-to-end HR analytics and predictive modeling tool that forecasts the likelihood of a candidate accepting a job offer. It combines data cleaning, feature engineering, and machine learning with an interactive Streamlit dashboard to provide recruiters with actionable insights on candidate performance, placement probability, and risk factors. The system enables data-driven hiring decisions, optimized recruitment strategies, and enhanced workforce planning.
 
 ⭐ If you like this project
+
 Give it a ⭐ on GitHub and share your feedback!
